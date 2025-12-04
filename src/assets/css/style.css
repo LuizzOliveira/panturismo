@@ -193,6 +193,7 @@ a:hover {
 
 /* Conteúdo Principal */
 .main-content {
+    padding: 20px;
     min-height: calc(100vh - 200px);
 }
 
@@ -269,7 +270,8 @@ a:hover {
 
 .btn-primary {
     background-color: var(--primary-color);
-    color: white;
+    color: black;
+    margin-bottom: 5px;
 }
 
 .btn-primary:hover {
@@ -1137,6 +1139,10 @@ tbody tr:last-child td {
 }
 
 .dark h2{
+    color: white;
+}
+
+.dark .title {
     color: white;
 }
 

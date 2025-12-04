@@ -22,7 +22,13 @@ require_once APP_PATH . '/config.php';
 require_once APP_PATH . '/controllers/HomeController.php';
 require_once APP_PATH . '/controllers/SobreController.php';
 require_once APP_PATH . '/controllers/GuiaController.php';
-require_once APP_PATH . '/controllers/PacotesController.php';
+require_once APP_PATH . '/controllers/BaseController.php';
+require_once APP_PATH . '/controllers/PackageController.php';
+require_once APP_PATH . '/controllers/AdminController.php';
+require_once APP_PATH . '/controllers/AdminPackageController.php';
+require_once APP_PATH . '/controllers/LoginController.php';
+
+
 
 // Roteamento simples
 $page = isset($_GET['page']) ? $_GET['page'] : 'home';
@@ -31,6 +37,8 @@ $action = isset($_GET['action']) ? $_GET['action'] : 'index';
 // Sanitizar entrada
 $page = preg_replace('/[^a-zA-Z0-9_-]/', '', $page);
 $action = preg_replace('/[^a-zA-Z0-9_-]/', '', $action);
+
+
 
 // Roteador
 switch ($page) {
@@ -41,7 +49,16 @@ switch ($page) {
         $controller = new GuiaController();
         break;
     case 'pacotes':
-        $controller = new PacotesController();
+        $controller = new PackageController();
+        break;
+    case 'admin':
+        $controller = new AdminController();
+        break;
+    case 'admin_packages':
+        $controller = new AdminPackageController();
+        break;
+    case 'login':
+        $controller = new LoginController();
         break;
     default:
         $controller = new HomeController();

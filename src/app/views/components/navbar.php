@@ -15,8 +15,14 @@
             <li><a href="<?php echo url('guia'); ?>" class="nav-link">Guia Turístico</a></li>
 
             <li class="dropdown">
-                <a href="<?php echo url('pacotes'); ?>" class="nav-link">Pacotes</a>
+                <a href="<?php echo url('pacotes&action=prontos'); ?>" class="nav-link">Pacotes</a>
             </li>
+            <li>
+                <a href="<?php echo url('login'); ?>" class="nav-link">
+                    <i class="fa fa-user-shield"></i> Login
+                </a>
+            </li>
+
         </ul>
 
         <form id="search-form" class="search-box" action="#" method="GET" autocomplete="off">
